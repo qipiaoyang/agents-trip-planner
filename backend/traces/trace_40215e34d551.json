@@ -1,0 +1,59 @@
+{
+  "trace_id": "trace_40215e34d551",
+  "request_id": "test_req_001",
+  "session_id": "test_session_001",
+  "agent_name": "stock_analysis",
+  "start_time": "2026-07-26T20:54:18.912840",
+  "end_time": "2026-07-26T20:54:18.912840",
+  "total_duration_ms": 0.0,
+  "steps": [
+    {
+      "step_id": "step_input",
+      "step_type": "input",
+      "timestamp": "2026-07-26T20:54:18.912840",
+      "duration_ms": 0.0,
+      "input": "测试轨迹保存",
+      "output": "",
+      "context": {
+        "source": "user"
+      },
+      "metadata": {},
+      "error": ""
+    },
+    {
+      "step_id": "step_2",
+      "step_type": "test_step",
+      "timestamp": "2026-07-26T20:54:18.912840",
+      "duration_ms": 0.0,
+      "input": "测试输入",
+      "output": "测试输出",
+      "context": {
+        "test": "context"
+      },
+      "metadata": {},
+      "error": ""
+    },
+    {
+      "step_id": "step_hallucination",
+      "step_type": "hallucination_check",
+      "timestamp": "2026-07-26T20:54:18.912840",
+      "duration_ms": 0.0,
+      "input": "最终输出",
+      "output": "{'score': 0.5, 'is_hallucination': False, 'reasons': ['上下文匹配度低: 0.00', '输出过短，可能未充分分析'], 'confidence': 0.5}",
+      "context": {
+        "score": 0.5,
+        "is_hallucination": false,
+        "reasons": [
+          "上下文匹配度低: 0.00",
+          "输出过短，可能未充分分析"
+        ],
+        "confidence": 0.5
+      },
+      "metadata": {},
+      "error": ""
+    }
+  ],
+  "final_output": "最终输出",
+  "hallucination_score": 0.5,
+  "confidence_score": 0.5
+}

@@ -1,0 +1,94 @@
+{
+  "test_cases": [
+    {
+      "id": "tc_001",
+      "question": "今天涨停的股票有哪些？",
+      "ground_truth_answer": "今日涨停股票主要集中在AI芯片和新能源板块，包括多只连板个股。",
+      "ground_truth_sources": ["pankaila_涨停分析_20260724"],
+      "expected_data_type": "涨停分析",
+      "difficulty": "easy",
+      "tags": ["涨停", "市场概况"]
+    },
+    {
+      "id": "tc_002",
+      "question": "300001今天的龙虎榜买入情况如何？",
+      "ground_truth_answer": "300001今日龙虎榜显示机构净买入，买方席位以机构为主。",
+      "ground_truth_sources": ["pankaila_龙虎榜_300001_20260724"],
+      "expected_data_type": "龙虎榜",
+      "difficulty": "medium",
+      "tags": ["龙虎榜", "个股"]
+    },
+    {
+      "id": "tc_003",
+      "question": "今天市场情绪怎么样？涨跌家数如何？",
+      "ground_truth_answer": "今日市场情绪偏暖，上涨家数多于下跌家数，封板率较高。",
+      "ground_truth_sources": ["pankaila_市场情绪_20260724"],
+      "expected_data_type": "市场情绪",
+      "difficulty": "easy",
+      "tags": ["情绪", "市场概况"]
+    },
+    {
+      "id": "tc_004",
+      "question": "今天有哪些热点题材？哪个题材最强？",
+      "ground_truth_answer": "今日最强题材为AI算力概念，其次为光伏和储能板块。",
+      "ground_truth_sources": ["pankaila_热点题材_20260724"],
+      "expected_data_type": "热点题材",
+      "difficulty": "medium",
+      "tags": ["题材", "板块分析"]
+    },
+    {
+      "id": "tc_005",
+      "question": "300001和300088今天的资金流向对比如何？",
+      "ground_truth_answer": "300001主力资金净流入，300088主力资金净流出，两股资金流向相反。",
+      "ground_truth_sources": ["pankaila_龙虎榜_300001_20260724", "pankaila_龙虎榜_300088_20260724"],
+      "expected_data_type": "龙虎榜",
+      "difficulty": "hard",
+      "tags": ["龙虎榜", "个股对比", "资金流向"]
+    },
+    {
+      "id": "tc_006",
+      "question": "今天涨停的股票有什么共性特征？",
+      "ground_truth_answer": "今日涨停股共性：多数为低市值个股，且集中在科技板块，连板股占比较高。",
+      "ground_truth_sources": ["pankaila_涨停分析_20260724"],
+      "expected_data_type": "涨停分析",
+      "difficulty": "hard",
+      "tags": ["涨停", "共性分析"]
+    },
+    {
+      "id": "tc_007",
+      "question": "300096今天的个股诊断结果是什么？",
+      "ground_truth_answer": "300096技术面偏弱，主力资金持续流出，短期建议观望。",
+      "ground_truth_sources": ["pankaila_个股诊断_300096_20260724"],
+      "expected_data_type": "个股诊断",
+      "difficulty": "medium",
+      "tags": ["个股诊断", "个股"]
+    },
+    {
+      "id": "tc_008",
+      "question": "今天的连板股有几只？最高连板数是多少？",
+      "ground_truth_answer": "今日连板股共5只，最高连板数为4连板。",
+      "ground_truth_sources": ["pankaila_涨停分析_20260724"],
+      "expected_data_type": "涨停分析",
+      "difficulty": "medium",
+      "tags": ["涨停", "连板"]
+    },
+    {
+      "id": "tc_009",
+      "question": "对比今天和昨天的市场情绪变化",
+      "ground_truth_answer": "今日市场情绪较昨日明显回暖，上涨家数增加，封板率提升。",
+      "ground_truth_sources": ["pankaila_市场情绪_20260724", "pankaila_市场情绪_20260723"],
+      "expected_data_type": "市场情绪",
+      "difficulty": "hard",
+      "tags": ["情绪", "对比分析"]
+    },
+    {
+      "id": "tc_010",
+      "question": "今天AI相关题材的涨停个股有哪些？",
+      "ground_truth_answer": "今日AI相关涨停个股包括算力芯片、CPO光模块等方向的多只股票。",
+      "ground_truth_sources": ["pankaila_热点题材_20260724", "pankaila_涨停分析_20260724"],
+      "expected_data_type": "热点题材",
+      "difficulty": "hard",
+      "tags": ["题材", "涨停", "AI"]
+    }
+  ]
+}

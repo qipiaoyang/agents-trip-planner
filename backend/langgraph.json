@@ -1,0 +1,5 @@
+{
+  "dependencies": ["."],
+  "env_file": ".env",
+  "module": "app.harness"
+}
